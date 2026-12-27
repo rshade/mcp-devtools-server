@@ -53,7 +53,7 @@
     "context7": "^1.0.0",
     "dotenv": "^17.2.3",
     "execa": "^9.0.0",
-    "glob": "^13.0.0",
+    "glob": "^14.0.0",
     "lru-cache": "^11.2.2",
     "semver": "^7.7.3",
     "shiki": "^3.15.0",
@@ -88,10 +88,10 @@
     "@jest/transform": "^30.0.0",
     "js-yaml": "^4.1.1",
     "jest": {
-      "glob": "^13.0.0"
+      "glob": "^14.0.0"
     },
     "markdownlint-cli": {
-      "glob": "^13.0.0"
+      "glob": "^14.0.0"
     }
   }
 }
